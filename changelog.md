@@ -1,3 +1,9 @@
+# 0.2.0
+- Updated to Part Patch Utils 1.1.0.
+- Added support for Ignition 1.3.0.
+- Added constant parameters to `SLIMRConfig`, which generally should be zero but can offer some useful control (`podConstant` is set to a default value of 0.2 for example).
+- Improved support for Bluedog Design Bureau and Chemical Propulsion by handling everything natively.
+- Moved patch ordering to just after Part Patch Utils so that other late-running mods can follow later, namely Chemical Core 1.5.2 and Chemical Propulsion 1.7.1.
 # 0.1.1
 - Adjusted default tank densities:
   - LqdMethane: 0.000020625 → 0.00002375
