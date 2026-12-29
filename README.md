@@ -1,4 +1,4 @@
-# SLIMR
+![header.png](https://raw.githubusercontent.com/CharleRoger/SLIMR/refs/heads/main/header.png)
 
 SLIMR (Simple Lightweight Inert Mass Rebalance) is a mod for Kerbal Space Program which adjusts the dry mass of all parts according to their type, as well as making some changes to particular parts, to achieve rocket mass fractions similar to reality.
 
