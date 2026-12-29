@@ -13,8 +13,8 @@ This mod should be compatible with most part mods, and has additionally been exp
 
 - [B9PartSwitch (1.1.0)](https://github.com/KSPModStewards/VABOrganizer)
 - [Bluedog Design Bureau (1.14.0)](https://github.com/CobaltWolf/Bluedog-Design-Bureau)
-- [Chemical Propulsion (1.7.1)](https://github.com/CharleRoger/ChemicalPropulsion)
-- [Chemical Core (1.5.2)](https://github.com/CharleRoger/ChemicalCore)
+- [Chemical Propulsion (1.7.2)](https://github.com/CharleRoger/ChemicalPropulsion)
+- [Chemical Core (1.6.0)](https://github.com/CharleRoger/ChemicalCore)
 - [Cryogenic Tanks (1.6.7)](https://github.com/post-kerbin-mining-corporation/CryoTanks)
 
 ## License
