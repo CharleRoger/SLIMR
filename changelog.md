@@ -2,6 +2,8 @@
 - Updated to Part Patch Utils 1.2.0.
 - Added a tank mass multiplier which applies to any residual mass on a "tank" part separate to the actual tank volume mass.
 - Added separate probe part mass handling.
+- Added bespoke changes for Bluedog Design Bureau parts:
+  - Apollo Command Module Boilerplate
 # 0.2.0
 - Updated to Part Patch Utils 1.1.0.
 - Added support for Ignition 1.3.0.
