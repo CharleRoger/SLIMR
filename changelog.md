@@ -1,3 +1,6 @@
+# 0.2.1
+- Updated to Part Patch Utils 1.2.0.
+- Added separate probe part mass handling.
 # 0.2.0
 - Updated to Part Patch Utils 1.1.0.
 - Added support for Ignition 1.3.0.

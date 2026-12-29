@@ -5,7 +5,7 @@ SLIMR (Simple Lightweight Inert Mass Rebalance) is a mod for Kerbal Space Progra
 ## Dependencies
 
 - [ModuleManager (4.4.1)](https://github.com/sarbian/ModuleManager)
-- [Part Patch Utils (1.1.0)](https://github.com/CharleRoger/PartPatchUtils)
+- [Part Patch Utils (1.2.0)](https://github.com/CharleRoger/PartPatchUtils)
 
 ## Compatibility
 
