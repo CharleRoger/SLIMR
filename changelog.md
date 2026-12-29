@@ -1,5 +1,6 @@
 # 0.2.1
 - Updated to Part Patch Utils 1.2.0.
+- Added a tank mass multiplier which applies to any residual mass on a "tank" part separate to the actual tank volume mass.
 - Added separate probe part mass handling.
 # 0.2.0
 - Updated to Part Patch Utils 1.1.0.
